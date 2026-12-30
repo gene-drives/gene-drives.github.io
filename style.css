@@ -68,3 +68,5 @@ figcaption{font-size:15px;line-height:1.4;padding-top:10px}
 .releases .pics{height:auto}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.facts a.pdf{display:inline-block;margin:2px 0 6px;padding:9px 15px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-size:16px;font-weight:500;line-height:1.35}
+.facts a.pdf:hover{background:var(--ink);color:#fff}
