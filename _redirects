@@ -1,0 +1,6 @@
+/full-portfolio /portfolio 301
+/full-portfolio.html /portfolio 301
+/post/* https://genescreening.tumblr.com/post/:splat 301
+/tagged/* https://genescreening.tumblr.com/tagged/:splat 301
+/archive https://genescreening.tumblr.com/archive 301
+/archive/* https://genescreening.tumblr.com/archive/:splat 301
